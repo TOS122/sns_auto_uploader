@@ -1,0 +1,8 @@
+{
+  "title": "Sample short video title",
+  "description": "Sample description for YouTube and Instagram.",
+  "hashtags": ["#shorts", "#reels", "#sample"],
+  "privacy": "private",
+  "publish_youtube": true,
+  "publish_instagram": false
+}
